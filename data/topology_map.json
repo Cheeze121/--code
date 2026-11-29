@@ -1,0 +1,2844 @@
+{
+    "m1a1": {
+        "m1r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m1a2": {
+        "m1r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m1a3": {
+        "m1r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m1sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m1r1": {
+        "m1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m1r2": {
+        "m1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m1r3": {
+        "m1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m1e": {
+        "m1a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m4e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "m1sa": {
+        "m1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "m2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m1sb": {
+        "m1a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m2a1": {
+        "m2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a2": {
+        "m2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a3": {
+        "m2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a4": {
+        "m2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a5": {
+        "m2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a6": {
+        "m2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a7": {
+        "m2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a8": {
+        "m2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2r11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2a9": {
+        "m2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m2sd": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2se": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r1": {
+        "m2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r2": {
+        "m2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r3": {
+        "m2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r4": {
+        "m2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r5": {
+        "m2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r6": {
+        "m2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r7": {
+        "m2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r8": {
+        "m2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r9": {
+        "m2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r10": {
+        "m2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2r11": {
+        "m2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m2e": {
+        "m2a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m4e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "m2sa": {
+        "m2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m2sb": {
+        "m2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m2sc": {
+        "m2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "m3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m2sd": {
+        "m2a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m2se": {
+        "m2a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m3a1": {
+        "m3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a2": {
+        "m3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a3": {
+        "m3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a4": {
+        "m3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a5": {
+        "m3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a6": {
+        "m3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a7": {
+        "m3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a8": {
+        "m3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m3sd": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3se": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a9": {
+        "m3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a10": {
+        "m3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3a11": {
+        "m3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r1": {
+        "m3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r2": {
+        "m3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r3": {
+        "m3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r4": {
+        "m3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r5": {
+        "m3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r6": {
+        "m3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r7": {
+        "m3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r8": {
+        "m3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3r9": {
+        "m3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m3e": {
+        "m3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m4e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "m3sa": {
+        "m3a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "c3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m3sb": {
+        "m3a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "c3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m3sc": {
+        "m3a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "m4sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m3sd": {
+        "m3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m3se": {
+        "m3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m4a1": {
+        "m4a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a2": {
+        "m4a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a3": {
+        "m4a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a4": {
+        "m4a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a5": {
+        "m4a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a6": {
+        "m4a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r13": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a7": {
+        "m4a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r14": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a8": {
+        "m4r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r12": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r15": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a9": {
+        "m4a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m4sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4sd": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a10": {
+        "m4a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4a11": {
+        "m4a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r1": {
+        "m4a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r2": {
+        "m4a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r3": {
+        "m4a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r4": {
+        "m4a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r5": {
+        "m4a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r6": {
+        "m4a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r7": {
+        "m4a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r8": {
+        "m4a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r9": {
+        "m4a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r10": {
+        "m4a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r11": {
+        "m4a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r12": {
+        "m4a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r13": {
+        "m4a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r14": {
+        "m4a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4r15": {
+        "m4a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "m4e": {
+        "m4a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "m1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "m3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "m4sa": {
+        "m4a11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m4sb": {
+        "m4a11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m4sc": {
+        "m4a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "m4sd": {
+        "m4a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a1": {
+        "c1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a2": {
+        "c1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a3": {
+        "c1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a4": {
+        "c1a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a5": {
+        "c1a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "o11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a6": {
+        "c1a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a7": {
+        "c1a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a8": {
+        "c1a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a9": {
+        "c1a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1a10": {
+        "c1a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r1": {
+        "c1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r2": {
+        "c1a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r3": {
+        "c1a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r4": {
+        "c1a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r5": {
+        "c1a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r6": {
+        "c1a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r7": {
+        "c1a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r8": {
+        "c1a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1r9": {
+        "c1a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c1e": {
+        "c1a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "c2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "c3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "c1sa": {
+        "c2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c1sb": {
+        "c2sd": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c2a1": {
+        "c2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a2": {
+        "c2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a3": {
+        "c2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a4": {
+        "c2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a5": {
+        "c2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a6": {
+        "c2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a7": {
+        "c2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2a8": {
+        "c2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        }
+    },
+    "c2a9": {
+        "c2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2r12": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r1": {
+        "c2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r2": {
+        "c2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r3": {
+        "c2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r4": {
+        "c2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r5": {
+        "c2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r6": {
+        "c2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r7": {
+        "c2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r8": {
+        "c2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r9": {
+        "c2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r10": {
+        "c2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r11": {
+        "c2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2r12": {
+        "c2a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c2e": {
+        "c2a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "c1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "c3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "c2sa": {
+        "c2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c2sb": {
+        "c2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c2sc": {
+        "c2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c2sd": {
+        "c2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c3a1": {
+        "c3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a2": {
+        "c3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a3": {
+        "c3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a4": {
+        "c3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a5": {
+        "c3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a6": {
+        "c3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a7": {
+        "c3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a8": {
+        "c3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a9": {
+        "c3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3a10": {
+        "c3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3r9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        }
+    },
+    "c3r1": {
+        "c3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r2": {
+        "c3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r3": {
+        "c3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r4": {
+        "c3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r5": {
+        "c3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r6": {
+        "c3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r7": {
+        "c3a8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r8": {
+        "c3a9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3r9": {
+        "c3a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "c3e": {
+        "c3a10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "c1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "c2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "c3sa": {
+        "c3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c3sb": {
+        "c3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "m3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "c3sc": {
+        "c2sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e1a1": {
+        "e1r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "e1sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e1r1": {
+        "e1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "e1r2": {
+        "e1r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "o4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e1e": {
+        "e1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "e2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "e3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "e1sa": {
+        "e1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "e1sb": {
+        "e1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2sd": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "e2a1": {
+        "e2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "e2sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2a2": {
+        "e2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2a3": {
+        "e2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2a4": {
+        "e2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2a5": {
+        "e2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2a6": {
+        "e2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2a7": {
+        "e2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e2r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2r1": {
+        "e2a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2r2": {
+        "e2a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2r3": {
+        "e2a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2r4": {
+        "e2a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2r5": {
+        "e2a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2r6": {
+        "e2a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e2e": {
+        "e2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "e1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "e3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "e2sa": {
+        "e2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m2se": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "e2sb": {
+        "e2a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3sd": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "e3a1": {
+        "e3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "e3sa": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3sb": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3a2": {
+        "e3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3r1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3a3": {
+        "e3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3a4": {
+        "e3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3r3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3a5": {
+        "e3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3r4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3a6": {
+        "e3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3r5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3a7": {
+        "e3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e3r6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3r1": {
+        "e3a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3r2": {
+        "e3a3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3r3": {
+        "e3a4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3r4": {
+        "e3a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3r5": {
+        "e3a6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3r6": {
+        "e3a7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "e3e": {
+        "e3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 2
+        },
+        "e1e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        },
+        "e2e": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 3
+        }
+    },
+    "e3sa": {
+        "e3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m3se": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "e3sb": {
+        "e3a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m4sc": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "o1": {
+        "o2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1a2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "o2": {
+        "o1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "o3": {
+        "o2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        },
+        "o4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "o4": {
+        "o3": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "e1r2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "o5": {
+        "o4": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "sh": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "o6": {
+        "o5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "ch": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "o7": {
+        "o6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "o8": {
+        "o7": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "Q2": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "o9": {
+        "o8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "Q1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "o10": {
+        "o1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "o11": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "o11": {
+        "o10": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "m1a1": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        },
+        "c1a5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "ch": {
+        "o6": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "sh": {
+        "o5": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 1
+        }
+    },
+    "Q1": {
+        "o9": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    },
+    "Q2": {
+        "o8": {
+            "distance": 0,
+            "angle": 0,
+            "accessibility": 0
+        }
+    }
+}
